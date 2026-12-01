@@ -1,0 +1,5 @@
+{
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "channel_id": "YOUR_CHANNEL_ID_HERE",
+  "admin_id": "YOUR_ADMIN_TELEGRAM_ID_HERE"
+}
