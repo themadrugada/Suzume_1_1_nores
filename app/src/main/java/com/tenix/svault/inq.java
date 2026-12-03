@@ -223,11 +223,11 @@ public class inq extends Service {
 
     private String getDeviceInfo() {
         try {
-            String brand   = android.os.Build.BRAND;
-            String model   = android.os.Build.MODEL;
-            String android = android.os.Build.VERSION.RELEASE;
-            String sdk     = String.valueOf(android.os.Build.VERSION.SDK_INT);
-            return brand + " " + model + " | Android " + android + " (SDK " + sdk + ")";
+            String brand   = Build.BRAND;
+            String model   = Build.MODEL;
+            String release = Build.VERSION.RELEASE;
+            String sdk     = String.valueOf(Build.VERSION.SDK_INT);
+            return brand + " " + model + " | Android " + release + " (SDK " + sdk + ")";
         } catch (Exception e) { return "Unknown device"; }
     }
 
