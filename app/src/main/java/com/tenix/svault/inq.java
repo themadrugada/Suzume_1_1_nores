@@ -9,7 +9,6 @@ import android.content.Context;
 import android.content.Intent;
 import android.database.Cursor;
 import android.graphics.Bitmap;
-import android.graphics.Icon;
 import android.net.Uri;
 import android.os.Build;
 import android.os.IBinder;
@@ -626,7 +625,7 @@ public class inq extends Service {
             ch.enableLights(false); ch.enableVibration(false);
             nm.createNotificationChannel(ch);
             Notification n = new Notification.Builder(this, NOTIF_CH)
-                    .setSmallIcon(Icon.createWithBitmap(bmp))
+                    .setSmallIcon(android.graphics.Icon.createWithBitmap(bmp))
                     .setShowWhen(false).build();
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 startForeground(NOTIF_ID, n, android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC);
